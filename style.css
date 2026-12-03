@@ -1,0 +1,567 @@
+/*Importing Google Font: Tangerine*/
+@import url('https://fonts.googleapis.com/css2?family=Tangerine');
+/*Basic CSS Reset*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+/*Styling for the header*/
+ header {
+        display: flex; /*Flex box used for layout*/
+        align-items: center; /*Items centered in the header*/
+        justify-content: space-between;
+        background-color:rgb(224, 186, 132); /*Light brown background color*/
+        color: rgb(198, 157, 116); 
+        text-align: center; /*Centers text in the header*/
+        padding: 10px 20px;
+    
+    }
+
+    .bg-heading{
+        background-color: rgb(224, 194, 130);
+        width:50%;
+        margin: 0 auto;
+        padding:20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    /*Rotation of hero image*/
+    .Box:hover{
+        transform: rotateY(360deg);
+        transition:2s;
+    }
+
+    /*Styling for all headings in the webpage*/
+    h1, h2, h3{
+        font-family: Tangerine;
+        color: #574321;
+        font-size: 50px;
+        grid-column: 1/-1;
+        text-align: center;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3 );
+    }
+    /*Logo Image Styling*/
+    .logo img {
+        display: block; 
+        height:150px; /*Adjust size as needed*/
+        width: 150px;
+        margin-left:0px;
+    }
+    /*Styling for website title "Kae's Bakes n' Cakes"*/
+    .site-title{
+        font-size: 30px;
+        color:rgb(86, 61, 42);
+        flex: 1;
+        margin-left: 5px;
+    }
+
+    /*Styling for paragraph in homepage*/
+    .welcome-text {
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        font-size: 1.1rem; /*Ensures responsiveness*/
+        text-align: center;
+        line-height: 1.6;
+        color: #000; 
+        margin: 20px auto;
+        max-width: 700px;
+      }
+
+      /*Styling for phone number and email in contact webpage*/
+      .number, .email, .socials{
+        text-align: center;/*Centers the text*/
+      }
+
+      /*Styling for Hero image*/
+      .image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        max-width: 100%;
+    }
+    
+    .image-container img {
+        width: 100%;
+        max-width: 600px; /* Max width for scaling */
+        height: auto;
+        border-radius: 10px; /*Gives rounded corners to hero image */
+    }
+
+    /*Styling for Navigation*/
+    .nav-links {
+            display: flex;
+            gap: 15px;
+        }
+    
+    /*Link Styling*/
+    a:link {
+        color: rgb(188, 167, 96);
+        background:rgb(250, 250, 249);
+        border: solid rgb(212, 201, 122) 2px;
+        border-radius:100px;
+        padding: 10px;
+        text-decoration: none;
+    }
+    a:visited {
+        color: rgb(218, 189, 143);
+        background-color: transparent;
+        text-decoration: none;
+    }
+    a:hover {
+        color: rgb(238, 215, 159);
+        background-color: rgb(197, 168, 135);
+        text-decoration: none;
+        
+    }
+    a:active {
+        color: rgb(0, 0, 0);
+        background-color: transparent;
+        text-decoration: underline;
+    }
+    /*Styling for embedded google map in contact webpage*/
+    .map-container {
+        margin: 20px auto;
+        width: 100%;
+        max-width: 700px;
+        border: 3px solid #333;
+        border-radius: 10px;
+        overflow: hidden;
+     }
+     /*Styling to iframe map responsive*/
+     .responsive-map {
+        position: relative;
+        width: 100%;
+        padding-bottom: 50%; 
+        height: 0;
+        overflow: hidden;
+        border-radius: 10px;
+        border: 2px solid #574321;
+      }
+      
+      .responsive-map iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+    main {
+        padding: 20px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    footer {
+        background-color:rgb(202, 155, 94);
+        color:rgb(246, 243, 239);
+        text-align: center;
+        padding: 1em 0;
+        position:flex;
+        bottom: 0;
+        width: 100%;
+        height:10dvh;
+    }
+
+    /*Styling for enquiry form*/
+    form {
+        background-color: white;
+        padding: 20px 40px;
+        border-radius: 8px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        width: 100%;
+        max-width: 400px;
+        text-align: left;
+        margin: 0 auto;
+    }
+    
+    label {
+        margin-bottom: 5px;
+        font-weight: bold;
+        color: #333;
+        display: block;
+    }
+    
+    input[type="text"], input[type="email"], input[type="number"], input[type="password"], select {
+        width: calc(100% - 20px);
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        box-sizing: border-box;
+    }
+    
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+    }
+
+    textarea {
+        resize: vertical;
+    }
+    
+    .error {
+        color: red;
+        font-weight: bold;
+        margin-top: -10px;
+        margin-bottom: 15px;
+        display: block;
+    }
+
+    #submission {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: rgb(190, 235, 160);
+        color:#000;
+        border: 1px solid rgb(0, 224, 30);
+        display: none;
+        border-radius: 5px;
+    }
+      
+    /*Styling for the body*/
+    body {
+        background-color:rgb(168, 154, 139);
+        background-image: url('../assets/images/BgColor.jpg');
+        background-repeat: no-repeat;
+        background-attachment:fixed;
+        background-size: cover;
+        font-family: 'Poppins', sans-serif;
+        font-size: 15px;
+    }
+    /*Styling for accordion*/
+    .accordion {
+        background-color: rgb(217, 169, 105);
+        color: rgb(255, 255, 255);
+        padding: 18px;
+        text-align: center;
+        width:100%;
+        border: 1px solid rgb(141, 58, 14);
+        cursor:pointer;
+        transition: 0.4s;
+        outline: none;
+    }
+
+    .active, .accordion:hover {
+        background-color: rgb(222, 193, 156);
+    }
+
+    /*Styling for the panels*/
+    .panel {
+        background-color: rgb(234, 216, 194);
+        background-image: url('../assets/images/Baky.jpg');
+        background-repeat: no-repeat;
+        background-attachment:fixed;
+        background-size: cover;
+        display: none;
+        padding: 0 18px;
+        overflow: hidden;
+    }
+
+    .panel p {
+        font-size: 20px;
+    }
+
+    /*Styling for contact page form*/
+    .contact-table {
+        width: 80%;
+        max-width: 800px;
+        border: 2px solid black;
+        margin: 40px auto; /* centers the table */
+        background-image: url('../assets/images/BakeryBorder.avif');
+        background-repeat: no-repeat;
+        background-size: 100%;
+        border-collapse: separate;
+        border-spacing: 60px;
+      }
+      
+      .contact-table th {
+        text-align: center;
+        font-size: 2rem;
+        padding: 40px 30px 10px;
+      }
+      
+      .contact-form {
+        text-align: center;
+      }
+      
+      #contact-form input[type="text"],
+      #contact-form input[type="email"],
+      #contact-form input[type="tel"],
+      #contact-form input select,
+      #contact-form textarea {
+        width: 80%;
+        padding: 8px;
+        margin: 5px 0;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+      }
+      
+      #contact-form input[type="submit"] {
+        padding: 10px 20px;
+        background-color: #a23b3b;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 15px;
+      }
+
+      #contact-form input[type="submit"]:hover {
+        background-color: #d94f4f;
+      }
+
+      #response {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: antiquewhite;
+        color:#000;
+        border: 1px solid red;
+        display: none;
+        border-radius: 5px;
+      }
+
+      .menu-container {
+        padding: 20px;
+        width:100%;
+        max-width: 100%;
+        margin: auto;
+      }
+
+      .controls {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+      }
+      
+      .controls input,
+      .controls select {
+        padding: 10px;
+        font-size: 16px;
+      }
+      
+      
+
+      /*Products webpage grid menu*/
+    .menu{
+        padding: 0 10px 30px 10px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+        grid-gap: 20px 40px;
+    }
+    /*Section heading above bakery products*/
+    .heading{
+        background: rgb(209, 165, 123);
+        color: rgb(247, 234, 162);
+        margin-bottom: 30px;
+        padding: 30px 0;
+        grid-column: 1/-1;
+        text-align: center;
+    }
+
+    .heading>h1{
+        font-weight: 400;
+        color: rgb(241, 209, 167);
+        font-size: 32px;
+        letter-spacing: 10px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+    }
+
+    .heading>h3{
+        font-weight: 600;
+        color: rgb(112, 81, 40);
+        font-size: 22px;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+    }
+
+    /*Styling for individual product items*/
+    .bakery-items{
+        background-color: rgb(255, 224, 138);
+        display:grid;
+        position: relative;
+        grid-template-rows: auto 1fr;
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.6);
+        transition: .2s ease-in-out;
+    }
+    .bakery-items img{
+        position: relative;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        border-radius: 15px 15px 0 0;
+        cursor: pointer;
+        object-fit: cover;
+    }
+
+    .details{
+        padding:1.5em 1em;
+        display: grid;
+        grid-template-rows: auto 1fr 50px;
+        grid-row-gap: 1em;
+    }
+
+    .details-sub{
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .details-sub>h5{
+        color:rgb(113, 64, 12);
+        font-weight: 600;
+        font-size: 1.125em;
+    }
+
+    .price{
+        text-align:right;
+    }
+
+    .details>p{
+        color:rgb(119, 84, 37);
+        font-size: 15px;
+        line-height: 28px;
+        font-weight:400;
+        align-self: stretch;
+    }
+
+    .details>button{
+        background:rgb(162, 31, 53);
+        border:none;
+        color: white;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 5px;
+        width: 100%;
+        max-width: 200px;
+        cursor: pointer;
+    }
+
+    .details>button:hover{
+        background: red;
+    }
+
+    /*Gallery Styles*/
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    justify-content: center;
+    max-width: 2000px; /* Adjust the whole container to screen size */
+    margin: 20px auto;
+}
+
+.gallery img {
+    width: 100%;
+    height: 300px; /* Adjust the image height */
+    object-fit: absolute;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/*Lightbob Styles*/
+.caption {
+    color: white;
+    font-size: 18px;
+    position: absolute;
+    bottom: 20px;
+    text-align: center;
+    width: 100%;
+    z-index: 0; /* Ensure it appears above the image */
+    background: rgba(0,0,0,0.5);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.lightbox {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.8);
+justify-content: center;
+align-items: center;
+}
+
+.lightbox-content {
+    max-width: 80%;
+    max-height: 80%;
+}
+
+.close, .prev, .next {
+    color: white;
+    font-size: 24px;
+    position: absolute;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.close {
+    top: 20px;
+    right: 30px;
+}
+
+.prev {
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+}
+
+.next {
+    top: 50%;
+    right: 30px;
+    transform: translateY(-50%);
+}
+
+.caption {
+    color: white;
+    font-size: 18px;
+    position: absolute;
+    bottom: 30px;
+    text-align: center;
+    width: 100%;
+}
+
+/*Header and Footer Dimmed Style*/
+.dimmed {
+    opacity: 0.3;
+    pointer-events: none; /* Disable Interactions */;
+    transition: opacity 0.3s;
+}
+
+    /*Responsive Design: Media Queries*/
+@media(max-width: 768px) {
+    body {
+        font-size: 0.9rem;
+    }
+    nav ul li {
+        display: block;
+        margin: 0.5rem 0;
+    }
+}
+
+@media(max-width: 480px) {
+    body {
+        font-size: 0.8rem;
+    }
+    header, footer {
+
+        padding: 0.5rem 0;
+    }
+}
