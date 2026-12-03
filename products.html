@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Kae's Bakes n' Cakes product menu featuring delicious cakes, muffins, doughnuts and coffee. Perfect treats for any occasion, baked with fresh love.">
+    <title>Our Products - Tasty Cakes, Doughnuts, Muffins, and Drinks</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <!--<link rel="stylesheet" href="css/style.css">-->
+</head>
+<body>
+    <header class="bg-$red-200 text-white py-3">
+        <div class="container">
+          <div class="d-flex flex-column flex-lg-row align-items-center justify-content-between">
+            
+            <!-- Logo + Site Title -->
+            <div class="d-flex align-items-center mb-3 mb-lg-0">
+               <div class="logo"><img src="assets/images/Logo.jpg" alt="Logo" href="index.html"></div>
+               <div class="site-title">🍰🍪🧁 𝓚𝓪𝓮'𝓼 𝓑𝓪𝓴𝓮𝓼 𝓷' 𝓒𝓪𝓴𝓮𝓼 🥧🎂🍩</div>
+             </div>
+      
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-dark">
+              <div class="container-fluid p-0">
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                  <ul class="navbar-nav">
+                  <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="enquiry.html">Enquiry</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+      
+          </div>
+        </div>
+      </header>
+      
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+
+<main>
+   <div class="menu-container">
+     <div class="heading">
+       <h1>Bakery</h1>
+       <h3>&mdash;Menu&mdash;</h3>
+
+       <!-- Search + Filter -->
+       <div class="controls">
+         <input type="text" id="search" placeholder="Search by name or description">
+         <select id="categoryFilter">
+           <option value="All">All Categories</option>
+           <option value="Cakes">Cakes</option>
+           <option value="Muffin">Muffins</option>
+           <option value="Doughnuts">Doughnuts</option>
+           <option value="Drinks">Drinks</option>
+         </select>
+       </div>
+     </div>
+
+     <!-- Menu Items -->
+     <div class="menu" id="menu">
+       <div class="bakery-items" data-category="Cakes">
+         <img src="assets/images/NutellaCake.jpg" alt="Nutella Cake">
+         <div class="details">
+           <h5>Nutella Cake</h5>
+           <p>A rich and indulgent chocolate cake layered with creamy Nutella.</p>
+           <span class="price">R300</span>
+         </div>
+       </div>
+
+         <div class="bakery-items" data-category="Cakes">
+           <img src="assets/images/red-velvet-cake-1.jpg" alt="Red Velvet Cake">
+           <div class="details">
+             <h5>Red Velvet Cake</h5>
+             <p>Moist and velvety layers with a hint of cocoa, topped with smooth cream cheese frosting. A timeless classic.</p>
+             <span class="price">R250</span>
+           </div>
+         </div>
+
+         <div class="bakery-items" data-category="Cakes">
+           <img src="assets/images/small-vanilla-cake3.jpg" alt="Vanilla Cake">
+           <div class="details">
+             <h5>Vanilla Cake</h5>
+             <p>Light, fluffy, and full of flavors. A golden vanilla sponge cake perfect for any celebration or sweet craving.</p>
+             <span class="price">R200</span>
+           </div>
+         </div>
+
+       <div class="bakery-items" data-category="Muffin">
+         <img src="assets/images/BlueberryMuffins.jfif" alt="Blueberry Muffin">
+         <div class="details">
+           <h5>Blueberry Muffin</h5>
+           <p>Soft and moist with juicy blueberries in every bite.</p>
+           <span class="price">R20</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Muffin">
+         <img src="assets/images/cappuccinomuffin2.jpg" alt="Cappuccino Muffin">
+         <div class="details">
+           <h5>Cappuccino Muffin</h5>
+           <p>All the bold flavor of coffee in a fluffy muffin. Perfect for coffee lovers who want to chew their caffeine.</p>
+           <span class="price">R20</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Muffin">
+         <img src="assets/images/Chocolate-chip-muffin-Recipe-new-1140x1140.jpg" alt="Chocolate Chip Muffin">
+         <div class="details">
+           <h5>Chocolate Chip Muffin</h5>
+           <p>Packed with gooey chocolate chips and baked to golden perfection. A sweet treat you won’t forget.</p>
+           <span class="price">R20</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Doughnuts">
+         <img src="assets/images/Glazed doughnut.jpg" alt="Glazed Doughnut">
+         <div class="details">
+           <h5>Glazed Doughnut</h5>
+           <p>Light, fluffy, and coated in a silky glaze.</p>
+           <span class="price">R10 for 3</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Doughnuts">
+         <img src="assets/images/Cream doughnuts.jpg" alt="Cream Doughnut">
+         <div class="details">
+           <h5>Cream Doughnut</h5>
+           <p>Pillow-soft dough filled with smoot vanilla cream. A melt-in-your-mouth delight.</p>
+           <span class="price">R19</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Doughnuts">
+         <img src="assets/images/JellyDoughnuts.jpg" alt="Jelly Doughnut">
+         <div class="details">
+           <h5>Jelly Doughnut</h5>
+           <p>Golden on the outside, bursting with fruity jelly on the inside. A fun and flavorful surprise in every bite.</p>
+           <span class="price">R19</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Drinks">
+         <img src="assets/images/HotChocolate.avif" alt="Hot Chocolate">
+         <div class="details">
+           <h5>Hot Chocolate</h5>
+           <p>Rich, chocolaty, and heartwarming.</p>
+           <span class="price">R15</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Drinks">
+         <img src="assets/images/iced coffee.jpg" alt="Iced Coffee">
+         <div class="details">
+           <h5>Iced Coffee</h5>
+           <p>Chilled, bold, and refreshing. The perfect pick-me-up for a warm day.</p>
+           <span class="price">R20</span>
+         </div>
+       </div>
+
+       <div class="bakery-items" data-category="Drinks">
+         <img src="assets/images/coffee.jpg" alt="Coffee">
+         <div class="details">
+           <h5>Coffee</h5>
+           <p>Freshly brewed and full of flavor. A classic cup to energize your day.</p>
+           <span class="price">R14</span>
+         </div>
+       </div>
+
+     </div>
+   </div>
+ </main>
+
+<br>
+<br>
+<br>                                                                                                                                   
+<br>
+<footer>
+   <p>&copy; 2025 Kae's Bakes and Cakes</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
